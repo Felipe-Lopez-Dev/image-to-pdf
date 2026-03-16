@@ -1,0 +1,17 @@
+﻿[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transformador-formato"
+version = "0.1.0"
+description = "Convierte multiples imagenes en un unico PDF (CLI y GUI)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Felipe López Carvajal" }]
+dependencies = ["Pillow>=10.0.0"]
+
+[project.scripts]
+transformador = "transformador.cli:main"
+transformador-gui = "transformador.gui:main"
